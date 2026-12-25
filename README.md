@@ -2,7 +2,7 @@
 
 Jeu de tir de précision relaxant, en 3D dans le navigateur. On part d'un bureau au-dessus de la mer : un tableau de contrats, un établi, un carnet. On choisit une feuille, on rejoint une île ou un toit, on tire, on rentre. Cibles à plus de 2 km, chute de la balle bien réelle, robots de ronde dans une tour de bureaux. Aucune cible humaine, aucune scène à pied. Jeu original.
 
-Lancer : servir `public/web/` (`npx --yes http-server . -p 5180 -c-1 -o`) puis ouvrir `loisirs/simulateur-sniper/index.html`.
+Lancer : servir `public/web/` (`python -m http.server 8000`) puis ouvrir `loisirs/simulateur-sniper/index.html`.
 
 État : jouable du début à la fin, publié le 2026-12-02 sur https://yoannservices.github.io/simulateur-sniper/ (dépôt `yoannservices/simulateur-sniper`). Portée à 2 km, Île du Large et tour Altaïr publiées le 2026-12-02. Médailles, carnet de tir, coup du soir, météo changeante, défi du jour et stand de tir ajoutés et publiés le 2026-12-04.
 
@@ -64,7 +64,7 @@ test/logic.mjs         node test/logic.mjs
 - Hook local : `globalThis.__crep` (bloc `[local]`).
 
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 - **Menus (2026-12-22)** : pause = Continuer, Recommencer (pendant un contrat), Réglages, Écran titre. Titre = Jouer (ouvre le tableau des contrats), Réglages, Quitter (`data-quit`, index du site). Règle commune : `Loisirs\prive\REGLES-WEB.md`, « Menus ».
 - **Objets de décor** (2026-12-22) : kit commun `assets/props-kit.js`, plus de cube nu : meubles du bureau aux arêtes cassées (murs exclus).
